@@ -1,5 +1,45 @@
 [
   {
+    "id": "1798151799708-546",
+    "title": "山火事について知る - 林野庁ホームページ",
+    "source": "GOOGLE_NEWS",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NEp0YUZ0TDBFdkd5TGRHMW1zTlRybENiNHJacEhsU01xaVYtMGxuZVl4cWk2cDR5VEIwT0J3M1FxTWJNWGdjWUJERjhYX1Npa3BHQ1kwLTN3SWQzdlRzMHlGNmJ3SG5uR2pBQk1XbjA?oc=5",
+    "date": "2026-12-08",
+    "lat": 36.2048,
+    "lng": 138.2529,
+    "type": "forest"
+  },
+  {
+    "id": "1798151799709-865",
+    "title": "今治・山林火災現場再生へ 地元経済団体が市に苗木7種100本寄付、植樹（愛媛）（愛媛新聞ONLINE） - Yahoo!ニュース",
+    "source": "GOOGLE_NEWS",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYVpJY24xY2JGNXV5NklUS3dkQm1qTWstTW9pOHZlRjh0ckNONlNuenhqcm9HMWdsenFhYktFd3JXaml2cDVMRU92ZDlwZU5HdUFPOXFTel92a1VuY1RWaHFrdHV2MHA2bzFxbFoyaHA1aVFRbERIQ2s0UUJlRlE?oc=5",
+    "date": "2026-12-09",
+    "lat": 36.2048,
+    "lng": 138.2529,
+    "type": "temple"
+  },
+  {
+    "id": "1798151799709-603",
+    "title": "古町愛宕神社の火災は“放火”と断定…マスクにフード被った姿の男が神社へ入ったあと本殿全焼…警察が容疑者の動画を公開 - Yahoo!ニュース",
+    "source": "GOOGLE_NEWS",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzlicWM5VzJ2WndseWY4ZF9QZkQ5OFVZVm5PYUE5aG1YUWtHQUtzR04tSXBWTnBjNE1KTnBCVmNNV1pfc1Y4Mm9sTkRKQlFGcmZRUDNIYXRlWmJkSHhXeGh5Vlc2Z2xpbllOWVZMMURfYkU3THJYYU9jamkzaXc1bGw1UDlWQi1WVlRYYnpR?oc=5",
+    "date": "2026-12-19",
+    "lat": 36.2048,
+    "lng": 138.2529,
+    "type": "temple"
+  },
+  {
+    "id": "1798151799710-312",
+    "title": "収束見えぬインドネシア森林火災、煙害で9月に3500人犠牲か 雨期迎えても「気が抜けない」 - 中日新聞Web",
+    "source": "GOOGLE_NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lNTBZRGNrbUd5Nm9tSGtMR2xna3hYUm5EWEhkWFE2elVwamdoVVRKOGNwVmhCWllOOFF1T1FtQWNLR3dDbFNoVmREZVNueXc5LXV2Uw?oc=5",
+    "date": "2026-11-07",
+    "lat": 36.2048,
+    "lng": 138.2529,
+    "type": "forest"
+  },
+  {
     "id": "1798065710654-175",
     "title": "気候変動、世界各地で猛威 インドネシアで「東京16個分」の森林火災 - 日本経済新聞",
     "source": "GOOGLE_NEWS",
